@@ -1,0 +1,28 @@
+!Attributes:
+
+ProductID → PK, auto increment
+
+ProductName → text
+
+Price → decimal
+
+StockQuantity → int
+
+SupplierID → FK → Suppliers
+!Products
+Products(
+  ProductID PK AUTO_INCREMENT,
+  ProductName,
+  Price,
+  StockQuantity,
+  SupplierID FK → Suppliers(SupplierID)
+)
+
+!Sales
+
+Sales(
+  SaleID PK AUTO_INCREMENT,
+  ProductID FK → Products(ProductID),
+  QuantitySold,
+  SaleDate
+)
